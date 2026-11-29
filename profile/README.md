@@ -5,7 +5,7 @@
 **받을 수 있는 창업 지원금까지 예산으로 바꿔서, 창업할 서울 동네를 거꾸로 찾아 주는 서비스**
 
 <a href="https://town-signal.vercel.app"><img src="https://img.shields.io/badge/%EC%84%9C%EB%B9%84%EC%8A%A4-%EB%B0%94%EB%A1%9C%EA%B0%80%EA%B8%B0-2B5C8A?style=for-the-badge&logo=vercel&logoColor=white" alt="서비스 바로가기"></a>
-<img src="https://img.shields.io/badge/2026%20Y.A.B%20%ED%95%B4%EC%BB%A4%ED%86%A4-%E2%98%85%20%EC%9E%A5%EB%A0%A4%EC%83%81-C9A227?style=for-the-badge" alt="2026 Y.A.B 해커톤 장려상">
+<img src="https://img.shields.io/badge/2026%20Y.A.B%20%ED%95%B4%EC%BB%A4%ED%86%A4-%EC%9E%A5%EB%A0%A4%EC%83%81-E8902E?style=for-the-badge" alt="2026 Y.A.B 해커톤 장려상">
 <img src="https://img.shields.io/badge/%EC%98%81%EB%82%A8%EB%8C%80%ED%95%99%EA%B5%90-AI%EC%84%9C%EB%B9%84%EC%8A%A4%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-1B8A6B?style=for-the-badge" alt="영남대학교 AI서비스프로젝트">
 
 </div>
@@ -89,25 +89,9 @@ flowchart LR
 
 ## 성과
 
-<div align="center">
-<table>
-<tr>
-<td align="center" width="520">
-<br>
-<sub><b>2 0 2 6 &nbsp; Y . A . B &nbsp; H A C K A T H O N</b></sub>
-<h2>★ &nbsp;장 려 상&nbsp; ★</h2>
-<b>팀 홈즈시그널</b> &nbsp;·&nbsp; 타운시그널<br>
-<sub>2026. 11. 29. &nbsp;|&nbsp; 영남대학교 천마아트센터 이시원 컨벤션홀</sub><br>
-<sub>주관 영남대학교 첨단AI산업인재양성 부트캠프사업단 · 한국산업기술진흥원(KIAT)</sub>
-<br><br>
-</td>
-</tr>
-</table>
-</div>
-
 <img src="assets/slide_13_conclusion.jpg" alt="결론 — 지원금을 더하면 갈 수 있는 구가 13곳에서 24곳으로" width="100%">
 
-- **2026 Y.A.B 해커톤 장려상**(2026. 11. 29., 영남대학교) — 팀 홈즈시그널
+- **2026 Y.A.B 해커톤**(2026. 11. 29., 영남대학교) 최종 발표 · `장려상`
 - 시연 조건(29세 · 경력 2년 · 자본금 3천만 원 · 33㎡ · 커피)에서 지원금을 더하면 초기 임대비용을 감당할 수 있는 자치구가 **13곳 → 24곳**, 추천 1~3위(가회동 · 사직동 · 남영동)가 모두 **지원금이 있어야 후보에 들어옴**
 - 매출 예측 — 학습에 쓰지 않은 최근 두 분기(30,024건)에서 R² 0.94, 지난 분기 값을 그대로 쓸 때보다 오차 13% 작음
 - 영업 유지 예측 — C-index 0.67(운영 기준 0.65), 1 · 2 · 3년 영업 유지 확률이 실제와 3%p 이내
